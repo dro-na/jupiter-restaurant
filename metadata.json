@@ -1,0 +1,7 @@
+{
+  "name": "Copy of Jupiter Restaurant - Premium Dining",
+  "description": "A high-end, modern restaurant website for Jupiter Restaurant in Rivers State, Nigeria, featuring elegant design, menu previews, and real-time call/direction features.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
